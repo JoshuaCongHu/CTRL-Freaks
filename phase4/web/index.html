@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When is my ticket going to get done?</title>
+<link rel="icon" href="data:,">
+<!-- everything (fonts, people drawings, rough.js, the map) is in assets/ so this runs with no internet -->
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="hero" id="hero">
+  <div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><div class="dome"></div></div>
+  <div class="copy">
+    <h1>When is my ticket <em>going to get done?</em></h1>
+    <p class="lead">Tell us where you live and what you reported. We estimate the wait from 510,000 closed Buffalo 311 requests, then show the same ticket in every other council district.</p>
+    <form class="ticket" id="ticket">
+      <div class="field"><label for="district">Council district</label><select id="district"></select></div>
+      <div class="field"><label for="type">What you reported</label><select id="type"></select></div>
+      <div class="field"><label for="month">Month</label><select id="month"></select></div>
+      <button class="go" type="submit">Predict my wait</button>
+    </form>
+  </div>
+  <div class="crowd" id="crowd" aria-hidden="true"></div>
+</section>
+
+<main>
+  <section class="answer" id="answer" aria-live="polite">
+    <div>
+      <div class="big num"><svg class="loop" id="loop" aria-hidden="true"></svg><span id="days"></span><small id="unit">days</small></div>
+      <p class="say" id="say">Asking the model...</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Chance it runs slower than usual for this kind of request</dt><dd class="num" id="slow"></dd></div>
+      <div><dt>Typical wait for this kind of request, city-wide, on past tickets</dt><dd class="num" id="city"></dd></div>
+      <div><dt>Fastest district for the same ticket, by the model</dt><dd id="fast"></dd></div>
+    </dl>
+  </section>
+
+  <h2>Same ticket, <em>every district</em></h2>
+  <p class="sub">The map and the long bars show what really happened to this kind of request in each district. The small “model” number on each row is what our model predicts for your month. Where there was a real gap, like housing in North, the model pulls the districts much closer together than they really were. Click a district or a bar to move your ticket there.</p>
+  <p class="was">What actually happened <span>· typical wait on past tickets, 2020 to 2026</span></p>
+  <section class="split">
+    <div>
+      <svg id="map" viewBox="0 0 560 560" role="img" aria-label="Map of Buffalo council districts shaded by the typical wait on past tickets"></svg>
+      <div class="legend"><span>as fast as the fastest district</span><svg id="key" width="150" height="18" aria-hidden="true"></svg><span>3.5 times as long or more</span></div>
+    </div>
+    <div>
+      <div class="barkey" aria-hidden="true"><span><svg id="keyPast" width="26" height="14"></svg>past tickets</span><span><svg id="keyModel" width="8" height="18"></svg>model</span></div>
+      <div class="bars" id="bars"></div>
+    </div>
+  </section>
+
+  <h2>Is the gap between districts <em>getting better?</em></h2>
+  <p class="sub">Each bar is the slowest district's typical wait minus the fastest district's, on past tickets, for one year. A year only counts when every district closed at least 10 of that kind of request. Pick a kind of request to filter.</p>
+  <div class="chips" id="chips"></div>
+  <svg id="years" viewBox="0 0 1120 316" role="img" aria-label="Gap between slowest and fastest district by year"></svg>
+
+  <section class="trust">
+    <div>
+    <h2>How much to <em>trust this</em></h2>
+    <p>The kind of request explains most of the wait; where you live explains much less. Our models are modest (the wait model explains about <span id="r2">29%</span> of the variation, and the slow-or-not model is right about <span id="acc">66%</span> of the time), so read these as typical waits, not promises.</p>
+    <p id="flatNote">One more catch: the wait model gives each district the same percentage penalty for every kind of request, so it understates gaps that only show up for some requests, like housing violations in North.</p>
+    </div>
+    <figure aria-hidden="true"><img id="shrug" alt="" src="assets/peeps/b56ceaf5-7fb3-40a2-bb1a-d41c547c71ca.svg"><svg id="ground" width="220" height="8"></svg><div class="tbox">“So it's a guess?”<b>A guess with 510,000 tickets behind it.</b></div></figure>
+  </section>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

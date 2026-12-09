@@ -1,0 +1,1391 @@
+{
+  "districts": [
+    "DELAWARE",
+    "ELLICOTT",
+    "FILLMORE",
+    "LOVEJOY",
+    "MASTEN",
+    "NIAGARA",
+    "NORTH",
+    "SOUTH",
+    "UNIVERSITY"
+  ],
+  "types": [
+    "Housing Violations (Req_Serv)",
+    "Totes Replace (Req_Serv)",
+    "Garbage Missed Pick Up (Req_Serv)",
+    "Replacement Garbage Totes Request",
+    "Parking Issues (Req_Serv)",
+    "Pot Hole (Req_Serv)",
+    "Garbage Missed Pick Up",
+    "Housing or Building Violations(Exterior)",
+    "Street Snow Plowing (Req_Serv)",
+    "Police Issue (Req_Serv)",
+    "Rodents (Req_Serv)",
+    "Missed Pickup 2_Piece Large Trash (Req_Serv)",
+    "General Parking Issue(s)",
+    "Recycling Missed Pick Up (Req_Serv)",
+    "Streetlights (Req_Serv)",
+    "Pothole Issue",
+    "Quality of Life Issue (Req_Serv)",
+    "High Grass/Weeds",
+    "Recycling Tote Replace (Req_Serv)",
+    "PW Vacant Lot (Req_Serv)",
+    "Leaves / Lawn Debris (Req_Serv)",
+    "Missed Pickup; 2 Piece Large Trash",
+    "Streetlight(s) Issues",
+    "Order Additional or Change Current Totes",
+    "Recycling Missed Pick Up"
+  ],
+  "typeDept": {
+    "Housing Violations (Req_Serv)": "Permit & Inspection Services",
+    "Totes Replace (Req_Serv)": "Public Works, Parks, & Streets Department",
+    "Garbage Missed Pick Up (Req_Serv)": "Public Works, Parks, & Streets Department",
+    "Replacement Garbage Totes Request": "Public Works, Parks, & Streets Department",
+    "Parking Issues (Req_Serv)": "Parking Department",
+    "Pot Hole (Req_Serv)": "Public Works, Parks, & Streets Department",
+    "Garbage Missed Pick Up": "Public Works, Parks, & Streets Department",
+    "Housing or Building Violations(Exterior)": "Permit & Inspection Services",
+    "Street Snow Plowing (Req_Serv)": "Public Works, Parks, & Streets Department",
+    "Police Issue (Req_Serv)": "Buffalo Police Department",
+    "Rodents (Req_Serv)": "Public Works, Parks, & Streets Department",
+    "Missed Pickup 2_Piece Large Trash (Req_Serv)": "Public Works, Parks, & Streets Department",
+    "General Parking Issue(s)": "Parking Department",
+    "Recycling Missed Pick Up (Req_Serv)": "Public Works, Parks, & Streets Department",
+    "Streetlights (Req_Serv)": "Utilities",
+    "Pothole Issue": "Public Works, Parks, & Streets Department",
+    "Quality of Life Issue (Req_Serv)": "Buffalo Police Department",
+    "High Grass/Weeds": "Permit & Inspection Services",
+    "Recycling Tote Replace (Req_Serv)": "Public Works, Parks, & Streets Department",
+    "PW Vacant Lot (Req_Serv)": "Public Works, Parks, & Streets Department",
+    "Leaves / Lawn Debris (Req_Serv)": "Public Works, Parks, & Streets Department",
+    "Missed Pickup; 2 Piece Large Trash": "Public Works, Parks, & Streets Department",
+    "Streetlight(s) Issues": "National Grid",
+    "Order Additional or Change Current Totes": "Public Works, Parks, & Streets Department",
+    "Recycling Missed Pick Up": "Public Works, Parks, & Streets Department"
+  },
+  "typeGroup": {
+    "Housing Violations (Req_Serv)": "Violations & Inspections",
+    "Totes Replace (Req_Serv)": "Totes & Bins",
+    "Garbage Missed Pick Up (Req_Serv)": "Regular & Bulk Collection",
+    "Replacement Garbage Totes Request": "Totes & Bins",
+    "Parking Issues (Req_Serv)": "Parking Enforcement & Rules",
+    "Pot Hole (Req_Serv)": "Roads & Potholes",
+    "Garbage Missed Pick Up": "Regular & Bulk Collection",
+    "Housing or Building Violations(Exterior)": "Violations & Inspections",
+    "Street Snow Plowing (Req_Serv)": "Snow Management",
+    "Police Issue (Req_Serv)": "Fire Safety & Police",
+    "Rodents (Req_Serv)": "Violations & Inspections",
+    "Missed Pickup 2_Piece Large Trash (Req_Serv)": "Regular & Bulk Collection",
+    "General Parking Issue(s)": "Parking Enforcement & Rules",
+    "Recycling Missed Pick Up (Req_Serv)": "Regular & Bulk Collection",
+    "Streetlights (Req_Serv)": "Lighting & Signals",
+    "Pothole Issue": "Roads & Potholes",
+    "Quality of Life Issue (Req_Serv)": "Nuisance & Quality of Life",
+    "High Grass/Weeds": "Regular & Bulk Collection",
+    "Recycling Tote Replace (Req_Serv)": "Totes & Bins",
+    "PW Vacant Lot (Req_Serv)": "Vacant & Abandoned Properties",
+    "Leaves / Lawn Debris (Req_Serv)": "Regular & Bulk Collection",
+    "Missed Pickup; 2 Piece Large Trash": "Regular & Bulk Collection",
+    "Streetlight(s) Issues": "Lighting & Signals",
+    "Order Additional or Change Current Totes": "Totes & Bins",
+    "Recycling Missed Pick Up": "Regular & Bulk Collection"
+  },
+  "typeMedian": {
+    "Housing Violations (Req_Serv)": 8.73,
+    "Totes Replace (Req_Serv)": 5.93,
+    "Garbage Missed Pick Up (Req_Serv)": 1.65,
+    "Replacement Garbage Totes Request": 6.97,
+    "Parking Issues (Req_Serv)": 0.69,
+    "Pot Hole (Req_Serv)": 1.69,
+    "Garbage Missed Pick Up": 0.92,
+    "Housing or Building Violations(Exterior)": 10.03,
+    "Street Snow Plowing (Req_Serv)": 6.11,
+    "Police Issue (Req_Serv)": 0.92,
+    "Rodents (Req_Serv)": 14.04,
+    "Missed Pickup 2_Piece Large Trash (Req_Serv)": 2.6,
+    "General Parking Issue(s)": 0.81,
+    "Recycling Missed Pick Up (Req_Serv)": 2.9,
+    "Streetlights (Req_Serv)": 13.99,
+    "Pothole Issue": 1.2,
+    "Quality of Life Issue (Req_Serv)": 0.96,
+    "High Grass/Weeds": 6.92,
+    "Recycling Tote Replace (Req_Serv)": 14.94,
+    "PW Vacant Lot (Req_Serv)": 0.23,
+    "Leaves / Lawn Debris (Req_Serv)": 0.21,
+    "Missed Pickup; 2 Piece Large Trash": 0.89,
+    "Streetlight(s) Issues": 20.1,
+    "Order Additional or Change Current Totes": 27.77,
+    "Recycling Missed Pick Up": 2.88
+  },
+  "categoryMedian": {
+    "Abandoned Vehicles": 1.08,
+    "Administrative & Records": 5.72,
+    "Animal & Wildlife Control": 3.43,
+    "Drainage & Sewers": 5.28,
+    "Fire Safety & Police": 1.31,
+    "Graffiti & Obscenity": 7.96,
+    "Illegal Dumping & Debris": 0.97,
+    "Internal & Operations": 8.12,
+    "Lighting & Signals": 17.01,
+    "Meters & Apps": 2.97,
+    "Nuisance & Quality of Life": 2.36,
+    "Obstruction & Hazards": 37.01,
+    "Other": 12.86,
+    "Parking Enforcement & Rules": 0.73,
+    "Parks & Recreation": 3.08,
+    "Regular & Bulk Collection": 1.61,
+    "Roads & Potholes": 1.69,
+    "Sidewalks & Curbs": 19.96,
+    "Snow Management": 4.1,
+    "Totes & Bins": 7.04,
+    "Traffic & Lines": 1.04,
+    "Tree Maintenance": 2.31,
+    "Vacant & Abandoned Properties": 0.83,
+    "Violations & Inspections": 9.19,
+    "Water Services": 8.96
+  },
+  "byDistrict": {
+    "All requests": {
+      "DELAWARE": 3.91,
+      "ELLICOTT": 3.87,
+      "FILLMORE": 3.86,
+      "LOVEJOY": 4.06,
+      "MASTEN": 4.0,
+      "NIAGARA": 3.72,
+      "NORTH": 4.13,
+      "SOUTH": 4.1,
+      "UNIVERSITY": 4.72
+    },
+    "Housing Violations (Req_Serv)": {
+      "DELAWARE": 5.72,
+      "ELLICOTT": 8.9,
+      "FILLMORE": 10.88,
+      "LOVEJOY": 13.05,
+      "MASTEN": 7.9,
+      "NIAGARA": 6.97,
+      "NORTH": 19.95,
+      "SOUTH": 7.01,
+      "UNIVERSITY": 5.7
+    },
+    "Totes Replace (Req_Serv)": {
+      "DELAWARE": 4.28,
+      "ELLICOTT": 5.95,
+      "FILLMORE": 5.91,
+      "LOVEJOY": 6.04,
+      "MASTEN": 5.98,
+      "NIAGARA": 5.86,
+      "NORTH": 4.05,
+      "SOUTH": 6.03,
+      "UNIVERSITY": 5.94
+    },
+    "Garbage Missed Pick Up (Req_Serv)": {
+      "DELAWARE": 1.97,
+      "ELLICOTT": 1.62,
+      "FILLMORE": 1.15,
+      "LOVEJOY": 1.12,
+      "MASTEN": 1.72,
+      "NIAGARA": 1.67,
+      "NORTH": 1.89,
+      "SOUTH": 0.94,
+      "UNIVERSITY": 2.02
+    },
+    "Replacement Garbage Totes Request": {
+      "DELAWARE": 6.98,
+      "ELLICOTT": 7.01,
+      "FILLMORE": 6.97,
+      "LOVEJOY": 6.98,
+      "MASTEN": 7.01,
+      "NIAGARA": 6.98,
+      "NORTH": 7.01,
+      "SOUTH": 6.9,
+      "UNIVERSITY": 6.96
+    },
+    "Parking Issues (Req_Serv)": {
+      "DELAWARE": 0.68,
+      "ELLICOTT": 0.65,
+      "FILLMORE": 0.66,
+      "LOVEJOY": 0.7,
+      "MASTEN": 0.63,
+      "NIAGARA": 0.64,
+      "NORTH": 0.7,
+      "SOUTH": 0.85,
+      "UNIVERSITY": 0.76
+    },
+    "Pot Hole (Req_Serv)": {
+      "DELAWARE": 1.67,
+      "ELLICOTT": 1.83,
+      "FILLMORE": 1.84,
+      "LOVEJOY": 1.34,
+      "MASTEN": 1.84,
+      "NIAGARA": 1.82,
+      "NORTH": 1.62,
+      "SOUTH": 1.61,
+      "UNIVERSITY": 1.8
+    },
+    "Garbage Missed Pick Up": {
+      "DELAWARE": 1.02,
+      "ELLICOTT": 0.93,
+      "FILLMORE": 0.9,
+      "LOVEJOY": 0.89,
+      "MASTEN": 0.95,
+      "NIAGARA": 0.91,
+      "NORTH": 0.91,
+      "SOUTH": 0.87,
+      "UNIVERSITY": 0.99
+    },
+    "Housing or Building Violations(Exterior)": {
+      "DELAWARE": 13.07,
+      "ELLICOTT": 11.08,
+      "FILLMORE": 14.9,
+      "LOVEJOY": 12.93,
+      "MASTEN": 6.21,
+      "NIAGARA": 3.99,
+      "NORTH": 28.32,
+      "SOUTH": 5.22,
+      "UNIVERSITY": 13.71
+    },
+    "Street Snow Plowing (Req_Serv)": {
+      "DELAWARE": 5.88,
+      "ELLICOTT": 6.12,
+      "FILLMORE": 6.09,
+      "LOVEJOY": 7.94,
+      "MASTEN": 6.11,
+      "NIAGARA": 5.15,
+      "NORTH": 6.06,
+      "SOUTH": 7.16,
+      "UNIVERSITY": 6.97
+    },
+    "Police Issue (Req_Serv)": {
+      "DELAWARE": 0.99,
+      "ELLICOTT": 0.91,
+      "FILLMORE": 0.88,
+      "LOVEJOY": 0.96,
+      "MASTEN": 0.87,
+      "NIAGARA": 0.91,
+      "NORTH": 0.94,
+      "SOUTH": 0.98,
+      "UNIVERSITY": 0.89
+    },
+    "Rodents (Req_Serv)": {
+      "DELAWARE": 15.03,
+      "ELLICOTT": 15.86,
+      "FILLMORE": 14.9,
+      "LOVEJOY": 10.69,
+      "MASTEN": 13.05,
+      "NIAGARA": 13.77,
+      "NORTH": 14.0,
+      "SOUTH": 14.94,
+      "UNIVERSITY": 15.23
+    },
+    "Missed Pickup 2_Piece Large Trash (Req_Serv)": {
+      "DELAWARE": 3.0,
+      "ELLICOTT": 1.97,
+      "FILLMORE": 1.93,
+      "LOVEJOY": 1.95,
+      "MASTEN": 2.59,
+      "NIAGARA": 2.69,
+      "NORTH": 3.01,
+      "SOUTH": 1.88,
+      "UNIVERSITY": 3.77
+    },
+    "General Parking Issue(s)": {
+      "DELAWARE": 0.95,
+      "ELLICOTT": 0.12,
+      "FILLMORE": 0.84,
+      "LOVEJOY": 1.0,
+      "MASTEN": 0.74,
+      "NIAGARA": 0.75,
+      "NORTH": 0.8,
+      "SOUTH": 0.92,
+      "UNIVERSITY": 0.81
+    },
+    "Recycling Missed Pick Up (Req_Serv)": {
+      "DELAWARE": 3.75,
+      "ELLICOTT": 2.15,
+      "FILLMORE": 1.94,
+      "LOVEJOY": 1.97,
+      "MASTEN": 3.0,
+      "NIAGARA": 3.79,
+      "NORTH": 3.1,
+      "SOUTH": 1.89,
+      "UNIVERSITY": 3.8
+    },
+    "Streetlights (Req_Serv)": {
+      "DELAWARE": 14.05,
+      "ELLICOTT": 13.93,
+      "FILLMORE": 13.9,
+      "LOVEJOY": 13.71,
+      "MASTEN": 14.89,
+      "NIAGARA": 14.45,
+      "NORTH": 14.32,
+      "SOUTH": 13.98,
+      "UNIVERSITY": 14.05
+    },
+    "Pothole Issue": {
+      "DELAWARE": 1.27,
+      "ELLICOTT": 1.19,
+      "FILLMORE": 1.19,
+      "LOVEJOY": 1.17,
+      "MASTEN": 1.19,
+      "NIAGARA": 1.24,
+      "NORTH": 1.28,
+      "SOUTH": 1.22,
+      "UNIVERSITY": 1.12
+    },
+    "Quality of Life Issue (Req_Serv)": {
+      "DELAWARE": 1.02,
+      "ELLICOTT": 0.97,
+      "FILLMORE": 0.9,
+      "LOVEJOY": 0.96,
+      "MASTEN": 0.87,
+      "NIAGARA": 0.91,
+      "NORTH": 1.04,
+      "SOUTH": 1.14,
+      "UNIVERSITY": 1.09
+    },
+    "High Grass/Weeds": {
+      "DELAWARE": 8.01,
+      "ELLICOTT": 7.93,
+      "FILLMORE": 7.62,
+      "LOVEJOY": 9.12,
+      "MASTEN": 2.93,
+      "NIAGARA": 3.12,
+      "NORTH": 25.16,
+      "SOUTH": 3.7,
+      "UNIVERSITY": 13.4
+    },
+    "Recycling Tote Replace (Req_Serv)": {
+      "DELAWARE": 14.97,
+      "ELLICOTT": 15.05,
+      "FILLMORE": 14.18,
+      "LOVEJOY": 14.89,
+      "MASTEN": 15.02,
+      "NIAGARA": 15.02,
+      "NORTH": 14.11,
+      "SOUTH": 14.72,
+      "UNIVERSITY": 15.12
+    },
+    "PW Vacant Lot (Req_Serv)": {
+      "DELAWARE": 1.03,
+      "ELLICOTT": 0.22,
+      "FILLMORE": 0.22,
+      "LOVEJOY": 0.22,
+      "MASTEN": 0.21,
+      "NIAGARA": 0.83,
+      "NORTH": 0.26,
+      "SOUTH": 0.31,
+      "UNIVERSITY": 0.28
+    },
+    "Leaves / Lawn Debris (Req_Serv)": {
+      "DELAWARE": 0.23,
+      "ELLICOTT": 0.23,
+      "FILLMORE": 0.21,
+      "LOVEJOY": 0.2,
+      "MASTEN": 0.22,
+      "NIAGARA": 0.22,
+      "NORTH": 0.22,
+      "SOUTH": 0.19,
+      "UNIVERSITY": 0.19
+    },
+    "Missed Pickup; 2 Piece Large Trash": {
+      "DELAWARE": 0.93,
+      "ELLICOTT": 0.89,
+      "FILLMORE": 0.86,
+      "LOVEJOY": 0.89,
+      "MASTEN": 0.9,
+      "NIAGARA": 0.89,
+      "NORTH": 0.9,
+      "SOUTH": 0.85,
+      "UNIVERSITY": 0.9
+    },
+    "Streetlight(s) Issues": {
+      "DELAWARE": 19.9,
+      "ELLICOTT": 18.95,
+      "FILLMORE": 20.14,
+      "LOVEJOY": 20.73,
+      "MASTEN": 20.82,
+      "NIAGARA": 20.08,
+      "NORTH": 20.99,
+      "SOUTH": 20.01,
+      "UNIVERSITY": 20.96
+    },
+    "Order Additional or Change Current Totes": {
+      "DELAWARE": 28.28,
+      "ELLICOTT": 31.05,
+      "FILLMORE": 27.11,
+      "LOVEJOY": 29.06,
+      "MASTEN": 24.98,
+      "NIAGARA": 25.16,
+      "NORTH": 29.15,
+      "SOUTH": 28.84,
+      "UNIVERSITY": 23.09
+    },
+    "Recycling Missed Pick Up": {
+      "DELAWARE": 3.77,
+      "ELLICOTT": 3.03,
+      "FILLMORE": 2.1,
+      "LOVEJOY": 2.02,
+      "MASTEN": 3.67,
+      "NIAGARA": 2.06,
+      "NORTH": 3.09,
+      "SOUTH": 1.83,
+      "UNIVERSITY": 3.74
+    }
+  },
+  "gapByYear": {
+    "All requests": [
+      {
+        "year": 2020,
+        "slowest": "NIAGARA",
+        "slowestDays": 3.98,
+        "fastest": "FILLMORE",
+        "fastestDays": 3.02,
+        "gapDays": 0.95
+      },
+      {
+        "year": 2021,
+        "slowest": "LOVEJOY",
+        "slowestDays": 4.85,
+        "fastest": "DELAWARE",
+        "fastestDays": 3.51,
+        "gapDays": 1.34
+      },
+      {
+        "year": 2022,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 4.94,
+        "fastest": "NIAGARA",
+        "fastestDays": 3.79,
+        "gapDays": 1.15
+      },
+      {
+        "year": 2023,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 4.83,
+        "fastest": "FILLMORE",
+        "fastestDays": 3.62,
+        "gapDays": 1.21
+      },
+      {
+        "year": 2024,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 5.81,
+        "fastest": "NIAGARA",
+        "fastestDays": 3.86,
+        "gapDays": 1.94
+      },
+      {
+        "year": 2025,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 5.01,
+        "fastest": "ELLICOTT",
+        "fastestDays": 3.14,
+        "gapDays": 1.87
+      },
+      {
+        "year": 2026,
+        "slowest": "DELAWARE",
+        "slowestDays": 4.07,
+        "fastest": "NIAGARA",
+        "fastestDays": 2.43,
+        "gapDays": 1.64
+      }
+    ],
+    "Housing Violations (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "NIAGARA",
+        "slowestDays": 19.69,
+        "fastest": "UNIVERSITY",
+        "fastestDays": 5.03,
+        "gapDays": 14.67
+      },
+      {
+        "year": 2021,
+        "slowest": "NORTH",
+        "slowestDays": 23.71,
+        "fastest": "UNIVERSITY",
+        "fastestDays": 4.89,
+        "gapDays": 18.81
+      },
+      {
+        "year": 2022,
+        "slowest": "NORTH",
+        "slowestDays": 29.07,
+        "fastest": "NIAGARA",
+        "fastestDays": 4.74,
+        "gapDays": 24.33
+      },
+      {
+        "year": 2023,
+        "slowest": "LOVEJOY",
+        "slowestDays": 19.09,
+        "fastest": "SOUTH",
+        "fastestDays": 4.73,
+        "gapDays": 14.36
+      },
+      {
+        "year": 2024,
+        "slowest": "NORTH",
+        "slowestDays": 17.01,
+        "fastest": "NIAGARA",
+        "fastestDays": 3.93,
+        "gapDays": 13.07
+      }
+    ],
+    "Totes Replace (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "LOVEJOY",
+        "slowestDays": 5.98,
+        "fastest": "NORTH",
+        "fastestDays": 3.97,
+        "gapDays": 2.01
+      },
+      {
+        "year": 2021,
+        "slowest": "LOVEJOY",
+        "slowestDays": 6.03,
+        "fastest": "NORTH",
+        "fastestDays": 3.98,
+        "gapDays": 2.05
+      },
+      {
+        "year": 2022,
+        "slowest": "SOUTH",
+        "slowestDays": 6.05,
+        "fastest": "NORTH",
+        "fastestDays": 3.87,
+        "gapDays": 2.18
+      },
+      {
+        "year": 2023,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 6.77,
+        "fastest": "NORTH",
+        "fastestDays": 5.79,
+        "gapDays": 0.98
+      },
+      {
+        "year": 2024,
+        "slowest": "NORTH",
+        "slowestDays": 7.91,
+        "fastest": "ELLICOTT",
+        "fastestDays": 6.77,
+        "gapDays": 1.14
+      }
+    ],
+    "Garbage Missed Pick Up (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "DELAWARE",
+        "slowestDays": 0.9,
+        "fastest": "SOUTH",
+        "fastestDays": 0.71,
+        "gapDays": 0.18
+      },
+      {
+        "year": 2021,
+        "slowest": "NORTH",
+        "slowestDays": 1.91,
+        "fastest": "SOUTH",
+        "fastestDays": 0.91,
+        "gapDays": 1.0
+      },
+      {
+        "year": 2022,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 2.82,
+        "fastest": "SOUTH",
+        "fastestDays": 0.89,
+        "gapDays": 1.93
+      },
+      {
+        "year": 2023,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 3.14,
+        "fastest": "SOUTH",
+        "fastestDays": 1.69,
+        "gapDays": 1.45
+      },
+      {
+        "year": 2024,
+        "slowest": "ELLICOTT",
+        "slowestDays": 1.96,
+        "fastest": "NORTH",
+        "fastestDays": 1.19,
+        "gapDays": 0.77
+      }
+    ],
+    "Replacement Garbage Totes Request": [
+      {
+        "year": 2024,
+        "slowest": "MASTEN",
+        "slowestDays": 7.01,
+        "fastest": "SOUTH",
+        "fastestDays": 6.86,
+        "gapDays": 0.15
+      },
+      {
+        "year": 2025,
+        "slowest": "ELLICOTT",
+        "slowestDays": 6.84,
+        "fastest": "DELAWARE",
+        "fastestDays": 6.03,
+        "gapDays": 0.81
+      },
+      {
+        "year": 2026,
+        "slowest": "FILLMORE",
+        "slowestDays": 17.48,
+        "fastest": "SOUTH",
+        "fastestDays": 11.76,
+        "gapDays": 5.72
+      }
+    ],
+    "Parking Issues (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 0.69,
+        "fastest": "FILLMORE",
+        "fastestDays": 0.1,
+        "gapDays": 0.58
+      },
+      {
+        "year": 2021,
+        "slowest": "SOUTH",
+        "slowestDays": 0.77,
+        "fastest": "FILLMORE",
+        "fastestDays": 0.24,
+        "gapDays": 0.53
+      },
+      {
+        "year": 2022,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 0.81,
+        "fastest": "LOVEJOY",
+        "fastestDays": 0.59,
+        "gapDays": 0.22
+      },
+      {
+        "year": 2023,
+        "slowest": "SOUTH",
+        "slowestDays": 0.95,
+        "fastest": "MASTEN",
+        "fastestDays": 0.18,
+        "gapDays": 0.77
+      },
+      {
+        "year": 2024,
+        "slowest": "SOUTH",
+        "slowestDays": 1.0,
+        "fastest": "ELLICOTT",
+        "fastestDays": 0.14,
+        "gapDays": 0.86
+      }
+    ],
+    "Pot Hole (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "NORTH",
+        "slowestDays": 1.59,
+        "fastest": "LOVEJOY",
+        "fastestDays": 1.2,
+        "gapDays": 0.39
+      },
+      {
+        "year": 2021,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 1.67,
+        "fastest": "MASTEN",
+        "fastestDays": 1.19,
+        "gapDays": 0.49
+      },
+      {
+        "year": 2022,
+        "slowest": "MASTEN",
+        "slowestDays": 2.69,
+        "fastest": "ELLICOTT",
+        "fastestDays": 1.84,
+        "gapDays": 0.85
+      },
+      {
+        "year": 2023,
+        "slowest": "NIAGARA",
+        "slowestDays": 2.78,
+        "fastest": "NORTH",
+        "fastestDays": 1.74,
+        "gapDays": 1.04
+      },
+      {
+        "year": 2024,
+        "slowest": "LOVEJOY",
+        "slowestDays": 1.9,
+        "fastest": "NORTH",
+        "fastestDays": 1.16,
+        "gapDays": 0.74
+      }
+    ],
+    "Garbage Missed Pick Up": [
+      {
+        "year": 2024,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 1.77,
+        "fastest": "LOVEJOY",
+        "fastestDays": 0.98,
+        "gapDays": 0.78
+      },
+      {
+        "year": 2025,
+        "slowest": "DELAWARE",
+        "slowestDays": 1.07,
+        "fastest": "SOUTH",
+        "fastestDays": 0.89,
+        "gapDays": 0.18
+      },
+      {
+        "year": 2026,
+        "slowest": "DELAWARE",
+        "slowestDays": 0.85,
+        "fastest": "NORTH",
+        "fastestDays": 0.8,
+        "gapDays": 0.05
+      }
+    ],
+    "Housing or Building Violations(Exterior)": [
+      {
+        "year": 2024,
+        "slowest": "NORTH",
+        "slowestDays": 76.04,
+        "fastest": "NIAGARA",
+        "fastestDays": 5.72,
+        "gapDays": 70.32
+      },
+      {
+        "year": 2025,
+        "slowest": "NORTH",
+        "slowestDays": 27.17,
+        "fastest": "NIAGARA",
+        "fastestDays": 3.96,
+        "gapDays": 23.21
+      },
+      {
+        "year": 2026,
+        "slowest": "NORTH",
+        "slowestDays": 15.64,
+        "fastest": "NIAGARA",
+        "fastestDays": 2.95,
+        "gapDays": 12.69
+      }
+    ],
+    "Street Snow Plowing (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "MASTEN",
+        "slowestDays": 1.93,
+        "fastest": "NORTH",
+        "fastestDays": 0.19,
+        "gapDays": 1.74
+      },
+      {
+        "year": 2021,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 1.36,
+        "fastest": "SOUTH",
+        "fastestDays": 0.19,
+        "gapDays": 1.17
+      },
+      {
+        "year": 2022,
+        "slowest": "SOUTH",
+        "slowestDays": 8.28,
+        "fastest": "NIAGARA",
+        "fastestDays": 5.76,
+        "gapDays": 2.53
+      },
+      {
+        "year": 2023,
+        "slowest": "SOUTH",
+        "slowestDays": 2.95,
+        "fastest": "DELAWARE",
+        "fastestDays": 1.0,
+        "gapDays": 1.95
+      },
+      {
+        "year": 2024,
+        "slowest": "MASTEN",
+        "slowestDays": 3.05,
+        "fastest": "NORTH",
+        "fastestDays": 2.07,
+        "gapDays": 0.98
+      }
+    ],
+    "Police Issue (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "DELAWARE",
+        "slowestDays": 0.85,
+        "fastest": "UNIVERSITY",
+        "fastestDays": 0.66,
+        "gapDays": 0.19
+      },
+      {
+        "year": 2021,
+        "slowest": "DELAWARE",
+        "slowestDays": 1.71,
+        "fastest": "MASTEN",
+        "fastestDays": 0.88,
+        "gapDays": 0.84
+      },
+      {
+        "year": 2022,
+        "slowest": "DELAWARE",
+        "slowestDays": 0.91,
+        "fastest": "UNIVERSITY",
+        "fastestDays": 0.75,
+        "gapDays": 0.15
+      },
+      {
+        "year": 2023,
+        "slowest": "DELAWARE",
+        "slowestDays": 1.83,
+        "fastest": "NIAGARA",
+        "fastestDays": 0.94,
+        "gapDays": 0.9
+      },
+      {
+        "year": 2024,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 2.6,
+        "fastest": "DELAWARE",
+        "fastestDays": 0.95,
+        "gapDays": 1.65
+      }
+    ],
+    "Rodents (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "SOUTH",
+        "slowestDays": 16.03,
+        "fastest": "LOVEJOY",
+        "fastestDays": 7.96,
+        "gapDays": 8.07
+      },
+      {
+        "year": 2021,
+        "slowest": "ELLICOTT",
+        "slowestDays": 40.98,
+        "fastest": "NORTH",
+        "fastestDays": 28.1,
+        "gapDays": 12.88
+      },
+      {
+        "year": 2022,
+        "slowest": "ELLICOTT",
+        "slowestDays": 22.16,
+        "fastest": "NIAGARA",
+        "fastestDays": 13.96,
+        "gapDays": 8.2
+      },
+      {
+        "year": 2023,
+        "slowest": "ELLICOTT",
+        "slowestDays": 11.69,
+        "fastest": "LOVEJOY",
+        "fastestDays": 7.19,
+        "gapDays": 4.5
+      },
+      {
+        "year": 2024,
+        "slowest": "SOUTH",
+        "slowestDays": 1.93,
+        "fastest": "LOVEJOY",
+        "fastestDays": 1.12,
+        "gapDays": 0.82
+      }
+    ],
+    "Missed Pickup 2_Piece Large Trash (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "NORTH",
+        "slowestDays": 2.91,
+        "fastest": "SOUTH",
+        "fastestDays": 1.15,
+        "gapDays": 1.75
+      },
+      {
+        "year": 2021,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 3.84,
+        "fastest": "SOUTH",
+        "fastestDays": 1.88,
+        "gapDays": 1.97
+      },
+      {
+        "year": 2022,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 3.93,
+        "fastest": "SOUTH",
+        "fastestDays": 2.02,
+        "gapDays": 1.91
+      },
+      {
+        "year": 2023,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 3.98,
+        "fastest": "SOUTH",
+        "fastestDays": 1.98,
+        "gapDays": 2.0
+      },
+      {
+        "year": 2024,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 2.03,
+        "fastest": "SOUTH",
+        "fastestDays": 1.17,
+        "gapDays": 0.86
+      }
+    ],
+    "General Parking Issue(s)": [
+      {
+        "year": 2024,
+        "slowest": "LOVEJOY",
+        "slowestDays": 1.89,
+        "fastest": "ELLICOTT",
+        "fastestDays": 0.53,
+        "gapDays": 1.36
+      },
+      {
+        "year": 2025,
+        "slowest": "DELAWARE",
+        "slowestDays": 1.01,
+        "fastest": "ELLICOTT",
+        "fastestDays": 0.05,
+        "gapDays": 0.96
+      },
+      {
+        "year": 2026,
+        "slowest": "DELAWARE",
+        "slowestDays": 0.87,
+        "fastest": "UNIVERSITY",
+        "fastestDays": 0.56,
+        "gapDays": 0.31
+      }
+    ],
+    "Recycling Missed Pick Up (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 2.97,
+        "fastest": "ELLICOTT",
+        "fastestDays": 1.09,
+        "gapDays": 1.88
+      },
+      {
+        "year": 2021,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 3.13,
+        "fastest": "SOUTH",
+        "fastestDays": 1.15,
+        "gapDays": 1.97
+      },
+      {
+        "year": 2022,
+        "slowest": "NIAGARA",
+        "slowestDays": 4.98,
+        "fastest": "NORTH",
+        "fastestDays": 3.84,
+        "gapDays": 1.15
+      },
+      {
+        "year": 2023,
+        "slowest": "NIAGARA",
+        "slowestDays": 3.92,
+        "fastest": "SOUTH",
+        "fastestDays": 1.96,
+        "gapDays": 1.96
+      },
+      {
+        "year": 2024,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 3.79,
+        "fastest": "LOVEJOY",
+        "fastestDays": 1.82,
+        "gapDays": 1.97
+      }
+    ],
+    "Streetlights (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "NORTH",
+        "slowestDays": 18.88,
+        "fastest": "ELLICOTT",
+        "fastestDays": 15.03,
+        "gapDays": 3.85
+      },
+      {
+        "year": 2021,
+        "slowest": "MASTEN",
+        "slowestDays": 16.0,
+        "fastest": "LOVEJOY",
+        "fastestDays": 13.7,
+        "gapDays": 2.3
+      },
+      {
+        "year": 2022,
+        "slowest": "NIAGARA",
+        "slowestDays": 14.8,
+        "fastest": "SOUTH",
+        "fastestDays": 13.02,
+        "gapDays": 1.78
+      },
+      {
+        "year": 2023,
+        "slowest": "MASTEN",
+        "slowestDays": 14.11,
+        "fastest": "LOVEJOY",
+        "fastestDays": 12.75,
+        "gapDays": 1.36
+      },
+      {
+        "year": 2024,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 13.91,
+        "fastest": "ELLICOTT",
+        "fastestDays": 12.98,
+        "gapDays": 0.94
+      }
+    ],
+    "Pothole Issue": [
+      {
+        "year": 2024,
+        "slowest": "SOUTH",
+        "slowestDays": 2.78,
+        "fastest": "MASTEN",
+        "fastestDays": 1.05,
+        "gapDays": 1.73
+      },
+      {
+        "year": 2025,
+        "slowest": "DELAWARE",
+        "slowestDays": 2.81,
+        "fastest": "SOUTH",
+        "fastestDays": 1.65,
+        "gapDays": 1.17
+      },
+      {
+        "year": 2026,
+        "slowest": "MASTEN",
+        "slowestDays": 1.07,
+        "fastest": "UNIVERSITY",
+        "fastestDays": 0.7,
+        "gapDays": 0.37
+      }
+    ],
+    "Quality of Life Issue (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "ELLICOTT",
+        "slowestDays": 0.86,
+        "fastest": "LOVEJOY",
+        "fastestDays": 0.75,
+        "gapDays": 0.11
+      },
+      {
+        "year": 2021,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 1.22,
+        "fastest": "NIAGARA",
+        "fastestDays": 0.87,
+        "gapDays": 0.35
+      },
+      {
+        "year": 2022,
+        "slowest": "DELAWARE",
+        "slowestDays": 1.2,
+        "fastest": "FILLMORE",
+        "fastestDays": 0.74,
+        "gapDays": 0.45
+      },
+      {
+        "year": 2023,
+        "slowest": "NORTH",
+        "slowestDays": 1.84,
+        "fastest": "FILLMORE",
+        "fastestDays": 0.99,
+        "gapDays": 0.85
+      },
+      {
+        "year": 2024,
+        "slowest": "NORTH",
+        "slowestDays": 1.76,
+        "fastest": "DELAWARE",
+        "fastestDays": 1.0,
+        "gapDays": 0.76
+      }
+    ],
+    "High Grass/Weeds": [
+      {
+        "year": 2024,
+        "slowest": "NORTH",
+        "slowestDays": 70.18,
+        "fastest": "NIAGARA",
+        "fastestDays": 3.35,
+        "gapDays": 66.83
+      },
+      {
+        "year": 2025,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 22.83,
+        "fastest": "MASTEN",
+        "fastestDays": 3.68,
+        "gapDays": 19.14
+      },
+      {
+        "year": 2026,
+        "slowest": "NORTH",
+        "slowestDays": 14.26,
+        "fastest": "MASTEN",
+        "fastestDays": 0.94,
+        "gapDays": 13.32
+      }
+    ],
+    "Recycling Tote Replace (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 14.15,
+        "fastest": "SOUTH",
+        "fastestDays": 12.93,
+        "gapDays": 1.22
+      },
+      {
+        "year": 2021,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 14.93,
+        "fastest": "NORTH",
+        "fastestDays": 12.31,
+        "gapDays": 2.62
+      },
+      {
+        "year": 2022,
+        "slowest": "MASTEN",
+        "slowestDays": 18.1,
+        "fastest": "NORTH",
+        "fastestDays": 15.9,
+        "gapDays": 2.2
+      },
+      {
+        "year": 2023,
+        "slowest": "NIAGARA",
+        "slowestDays": 15.99,
+        "fastest": "NORTH",
+        "fastestDays": 14.28,
+        "gapDays": 1.71
+      },
+      {
+        "year": 2024,
+        "slowest": "NIAGARA",
+        "slowestDays": 18.51,
+        "fastest": "NORTH",
+        "fastestDays": 16.15,
+        "gapDays": 2.36
+      }
+    ],
+    "PW Vacant Lot (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "NIAGARA",
+        "slowestDays": 0.92,
+        "fastest": "UNIVERSITY",
+        "fastestDays": 0.17,
+        "gapDays": 0.75
+      },
+      {
+        "year": 2021,
+        "slowest": "DELAWARE",
+        "slowestDays": 2.95,
+        "fastest": "FILLMORE",
+        "fastestDays": 0.17,
+        "gapDays": 2.78
+      },
+      {
+        "year": 2022,
+        "slowest": "DELAWARE",
+        "slowestDays": 4.05,
+        "fastest": "MASTEN",
+        "fastestDays": 0.22,
+        "gapDays": 3.83
+      },
+      {
+        "year": 2023,
+        "slowest": "DELAWARE",
+        "slowestDays": 1.57,
+        "fastest": "SOUTH",
+        "fastestDays": 0.18,
+        "gapDays": 1.39
+      }
+    ],
+    "Leaves / Lawn Debris (Req_Serv)": [
+      {
+        "year": 2020,
+        "slowest": "DELAWARE",
+        "slowestDays": 0.22,
+        "fastest": "NORTH",
+        "fastestDays": 0.16,
+        "gapDays": 0.06
+      },
+      {
+        "year": 2021,
+        "slowest": "NORTH",
+        "slowestDays": 0.67,
+        "fastest": "UNIVERSITY",
+        "fastestDays": 0.16,
+        "gapDays": 0.51
+      },
+      {
+        "year": 2022,
+        "slowest": "NORTH",
+        "slowestDays": 0.27,
+        "fastest": "FILLMORE",
+        "fastestDays": 0.16,
+        "gapDays": 0.11
+      },
+      {
+        "year": 2023,
+        "slowest": "DELAWARE",
+        "slowestDays": 0.26,
+        "fastest": "SOUTH",
+        "fastestDays": 0.17,
+        "gapDays": 0.09
+      },
+      {
+        "year": 2024,
+        "slowest": "MASTEN",
+        "slowestDays": 0.76,
+        "fastest": "SOUTH",
+        "fastestDays": 0.17,
+        "gapDays": 0.59
+      }
+    ],
+    "Missed Pickup; 2 Piece Large Trash": [
+      {
+        "year": 2024,
+        "slowest": "ELLICOTT",
+        "slowestDays": 1.07,
+        "fastest": "FILLMORE",
+        "fastestDays": 0.87,
+        "gapDays": 0.2
+      },
+      {
+        "year": 2025,
+        "slowest": "DELAWARE",
+        "slowestDays": 0.92,
+        "fastest": "SOUTH",
+        "fastestDays": 0.86,
+        "gapDays": 0.06
+      },
+      {
+        "year": 2026,
+        "slowest": "NIAGARA",
+        "slowestDays": 0.88,
+        "fastest": "NORTH",
+        "fastestDays": 0.79,
+        "gapDays": 0.1
+      }
+    ],
+    "Streetlight(s) Issues": [
+      {
+        "year": 2024,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 20.93,
+        "fastest": "ELLICOTT",
+        "fastestDays": 18.87,
+        "gapDays": 2.07
+      },
+      {
+        "year": 2025,
+        "slowest": "NORTH",
+        "slowestDays": 25.48,
+        "fastest": "ELLICOTT",
+        "fastestDays": 20.0,
+        "gapDays": 5.48
+      },
+      {
+        "year": 2026,
+        "slowest": "MASTEN",
+        "slowestDays": 20.04,
+        "fastest": "SOUTH",
+        "fastestDays": 17.08,
+        "gapDays": 2.96
+      }
+    ],
+    "Order Additional or Change Current Totes": [
+      {
+        "year": 2024,
+        "slowest": "LOVEJOY",
+        "slowestDays": 31.22,
+        "fastest": "FILLMORE",
+        "fastestDays": 26.98,
+        "gapDays": 4.24
+      },
+      {
+        "year": 2025,
+        "slowest": "ELLICOTT",
+        "slowestDays": 34.04,
+        "fastest": "MASTEN",
+        "fastestDays": 21.07,
+        "gapDays": 12.97
+      },
+      {
+        "year": 2026,
+        "slowest": "ELLICOTT",
+        "slowestDays": 29.53,
+        "fastest": "UNIVERSITY",
+        "fastestDays": 21.08,
+        "gapDays": 8.46
+      }
+    ],
+    "Recycling Missed Pick Up": [
+      {
+        "year": 2024,
+        "slowest": "UNIVERSITY",
+        "slowestDays": 4.01,
+        "fastest": "LOVEJOY",
+        "fastestDays": 2.07,
+        "gapDays": 1.94
+      },
+      {
+        "year": 2025,
+        "slowest": "LOVEJOY",
+        "slowestDays": 5.89,
+        "fastest": "SOUTH",
+        "fastestDays": 2.97,
+        "gapDays": 2.92
+      },
+      {
+        "year": 2026,
+        "slowest": "DELAWARE",
+        "slowestDays": 1.94,
+        "fastest": "SOUTH",
+        "fastestDays": 0.89,
+        "gapDays": 1.05
+      }
+    ]
+  },
+  "rowCounts": {
+    "csvRows": 523933,
+    "closedRows": 510223,
+    "linearTrain": 408178,
+    "linearTest": 102045,
+    "forestTrain": 408178,
+    "forestTest": 102045
+  },
+  "scores": {
+    "linearR2Log": 0.289,
+    "linearR2Days": 0.031,
+    "forestAccuracy": 0.662
+  }
+}
