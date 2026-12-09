@@ -1,0 +1,108 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+
+\begin{document}
+
+\title{Phase 4: The Data Product\\How to Run and Use Our App}
+\author{\IEEEauthorblockN{Josh Hu}\IEEEauthorblockA{CTRL-Freaks, CSE 487 Fall 2026}}
+\maketitle
+\raggedbottom
+
+\section{What We Built}
+We created a web application that answers a single question for users of buffalo ``How long will it actually take to process my 311 ticket? '' Users choose their council district, the type of request and the month, and receive the predicted number of days. Also, the same ticket is shown in all 9 districts to analyze whether location matters. This is important to residents, students and city hall members because it allows transparency and allows informed and transparent descions to be made. It is a must us the students with the knowledge gained in cse 460 make the jargon of the reporting data into actual data people can understand!
+
+The backend is built with flask framework. The other imports two models that we trained in phase 2 using scikitlearn with approximately 510,000 closed 311 ticket. The frontend of the web app is basic HTML, CSS, and JavaScript. All the files are saved in the folder, so the application runs offline and doesn't need wifi.
+
+\section{How to Run It}
+So you will need python 3.11 or newer adn from the phase4 folder:
+
+\begin{verbatim}
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python app.py
+\end{verbatim}
+
+On windows use \texttt{.venv\textbackslash Scripts\textbackslash activate} for second line! Open \url{http://127.0.0.1:5050}. The models are already saved in the model folder so u dont need the csv or anything else to run.
+
+\section{How to Use It}
+On the first screen (Fig.~\ref{fig:home}), user needs to choose options in the three dropdowns and press ``Predict my wait''. The dropdowns utilize the same 25 categories used in our models but with simplified names. Walking crowd was based on 21st.dev with open peeps illustrations.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{figures/home.png}
+\caption{load in screen with 3 inputs}
+\label{fig:home}
+\end{figure}
+
+The result (Fig.~\ref{fig:result}) displays predicted days, probability of delay, and average delay for the whole city and the fastest district. E.g., housing violation in North district during December has the prediction of 13 days with the probability of being late for 69\%.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{figures/result.png}
+\caption{result of a house violation in the north region in december}
+\label{fig:result}
+\end{figure}
+
+Below that, there is a map and a bar chart showing the same ticket in all 9 districts (Fig.~\ref{fig:districts}). The bars are actual average delays and the green ticks are predictions made by the model. Users can click on a specific district in the map and the bar chart and everything else updates according to that choice. The sketchy style in the bar chart was made with rough.js.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{figures/districts.png}
+\caption{same ticket compared in every region. Bars are the actual ticket vs tick mark is are model}
+\label{fig:districts}
+\end{figure}
+
+Also, a year by year chart (Fig.~\ref{fig:years}) shows the difference between the slowest and the fastest district for each year. Ans so the filters at the top allow to select the type of request. In the year 2024 is labeled because it marks when Buffalo changed 311 system. For the housing violations the difference between the districts is 9.8 to 31 days each year.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{figures/years.png}
+\caption{gap between all the districts by each year and this is the housing violations one}
+\label{fig:years}
+\end{figure}
+
+Finally, at the bottom of the page (Fig.~\ref{fig:trust}) we clarify that the numbers are averages and cannot be considered as guarantees because the accuracy of our models isn't that high.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{figures/trust.png}
+\caption{our limitations}
+\label{fig:trust}
+\end{figure}
+
+\section{Using a different dataset}
+So any csv with the same column as our cleaned data will works. Run these in order then restart \texttt{app.py}:
+
+\begin{verbatim}
+python trainModels.py new.csv
+python makeCategoryData.py new.csv
+\end{verbatim}
+
+first line retrains both models and the second one makes the summaries that the page use!
+
+\section{Main Files}
+Also Table~\ref{tab:files} shows what each file does. The page gets all numbers from the \texttt{app.py}, \texttt{trainModels.py}, \texttt{makeCategoryData.py}, models and web folder each with a line descriptions.
+
+\begin{table}[h]
+\centering
+\caption{Main files in \texttt{src/phase4/}}
+\label{tab:files}
+\begin{tabular}{p{2.6cm}p{5.2cm}}
+\toprule
+File & What it does \\
+\midrule
+\texttt{app.py} & Flask server and API \\
+\texttt{trainModels.py} & Retrains the models from a CSV \\
+\texttt{makeCategoryData.py} & Makes the summary data for the page \\
+\texttt{models/} & Saved models and summary data \\
+\texttt{web/} & The web page and its assets \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\end{document}
