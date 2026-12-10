@@ -1,0 +1,712 @@
+{
+  "districts": [
+    "DELAWARE",
+    "ELLICOTT",
+    "FILLMORE",
+    "LOVEJOY",
+    "MASTEN",
+    "NIAGARA",
+    "NORTH",
+    "SOUTH",
+    "UNIVERSITY"
+  ],
+  "categories": [
+    "Regular & Bulk Collection",
+    "Totes & Bins",
+    "Violations & Inspections",
+    "Roads & Potholes",
+    "Snow Management",
+    "Parking Enforcement & Rules",
+    "Lighting & Signals",
+    "Tree Maintenance",
+    "Animal & Wildlife Control",
+    "Fire Safety & Police",
+    "Illegal Dumping & Debris",
+    "Vacant & Abandoned Properties",
+    "Nuisance & Quality of Life",
+    "Obstruction & Hazards",
+    "Drainage & Sewers",
+    "Sidewalks & Curbs",
+    "Internal & Operations",
+    "Other",
+    "Traffic & Lines",
+    "Water Services",
+    "Abandoned Vehicles",
+    "Parks & Recreation",
+    "Meters & Apps",
+    "Administrative & Records",
+    "Graffiti & Obscenity"
+  ],
+  "cats": {
+    "Regular & Bulk Collection": {
+      "label": "Missed garbage & bulk pickup",
+      "median": 1.61,
+      "pastMedians": {
+        "DELAWARE": 1.66,
+        "ELLICOTT": 1.23,
+        "FILLMORE": 1.38,
+        "LOVEJOY": 1.36,
+        "MASTEN": 1.64,
+        "NIAGARA": 1.29,
+        "NORTH": 1.94,
+        "SOUTH": 1.1,
+        "UNIVERSITY": 1.86
+      },
+      "gapByYear": {
+        "2020": 0.86,
+        "2021": 1.45,
+        "2022": 1.82,
+        "2023": 1.87,
+        "2024": 0.36,
+        "2025": 0.63,
+        "2026": 0.14
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 45278,
+      "slowReliable": true
+    },
+    "Totes & Bins": {
+      "label": "Garbage & recycling totes",
+      "median": 7.04,
+      "pastMedians": {
+        "DELAWARE": 7.06,
+        "ELLICOTT": 7.11,
+        "FILLMORE": 7.2,
+        "LOVEJOY": 7.05,
+        "MASTEN": 7.01,
+        "NIAGARA": 7.06,
+        "NORTH": 7.02,
+        "SOUTH": 7.0,
+        "UNIVERSITY": 6.98
+      },
+      "gapByYear": {
+        "2020": 0.11,
+        "2021": 0.21,
+        "2022": 0.59,
+        "2023": 0.97,
+        "2024": 1.56,
+        "2025": 0.88,
+        "2026": 6.21
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 31422,
+      "slowReliable": true
+    },
+    "Violations & Inspections": {
+      "label": "Housing & building violations",
+      "median": 9.19,
+      "pastMedians": {
+        "DELAWARE": 8.01,
+        "ELLICOTT": 10.09,
+        "FILLMORE": 11.06,
+        "LOVEJOY": 12.08,
+        "MASTEN": 8.04,
+        "NIAGARA": 6.8,
+        "NORTH": 19.95,
+        "SOUTH": 7.6,
+        "UNIVERSITY": 6.83
+      },
+      "gapByYear": {
+        "2020": 11.24,
+        "2021": 18.11,
+        "2022": 19.88,
+        "2023": 9.81,
+        "2024": 30.91,
+        "2025": 19.28,
+        "2026": 9.99
+      },
+      "dept": "Permit & Inspection Services",
+      "recentRows": 22145,
+      "slowReliable": true
+    },
+    "Roads & Potholes": {
+      "label": "Potholes & road repair",
+      "median": 1.69,
+      "pastMedians": {
+        "DELAWARE": 1.79,
+        "ELLICOTT": 1.77,
+        "FILLMORE": 1.65,
+        "LOVEJOY": 1.23,
+        "MASTEN": 1.72,
+        "NIAGARA": 1.98,
+        "NORTH": 1.82,
+        "SOUTH": 1.8,
+        "UNIVERSITY": 1.79
+      },
+      "gapByYear": {
+        "2020": 0.58,
+        "2021": 0.54,
+        "2022": 1.0,
+        "2023": 1.7,
+        "2024": 1.42,
+        "2025": 1.36,
+        "2026": 0.5
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 12048,
+      "slowReliable": true
+    },
+    "Snow Management": {
+      "label": "Snow plowing & salting",
+      "median": 4.1,
+      "pastMedians": {
+        "DELAWARE": 3.26,
+        "ELLICOTT": 4.17,
+        "FILLMORE": 3.72,
+        "LOVEJOY": 5.91,
+        "MASTEN": 3.95,
+        "NIAGARA": 3.26,
+        "NORTH": 3.97,
+        "SOUTH": 4.16,
+        "UNIVERSITY": 4.15
+      },
+      "gapByYear": {
+        "2020": 1.86,
+        "2021": 0.65,
+        "2022": 2.81,
+        "2023": 0.82,
+        "2024": 1.01,
+        "2025": 1.39,
+        "2026": 0.6
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 6684,
+      "slowReliable": true
+    },
+    "Parking Enforcement & Rules": {
+      "label": "Parking problems",
+      "median": 0.73,
+      "pastMedians": {
+        "DELAWARE": 0.78,
+        "ELLICOTT": 0.39,
+        "FILLMORE": 0.76,
+        "LOVEJOY": 0.77,
+        "MASTEN": 0.68,
+        "NIAGARA": 0.68,
+        "NORTH": 0.73,
+        "SOUTH": 0.87,
+        "UNIVERSITY": 0.77
+      },
+      "gapByYear": {
+        "2020": 0.58,
+        "2021": 0.53,
+        "2022": 0.22,
+        "2023": 0.77,
+        "2024": 0.65,
+        "2025": 0.95,
+        "2026": 0.32
+      },
+      "dept": "Parking Department",
+      "recentRows": 10703,
+      "slowReliable": true
+    },
+    "Lighting & Signals": {
+      "label": "Streetlights & signals",
+      "median": 17.01,
+      "pastMedians": {
+        "DELAWARE": 16.85,
+        "ELLICOTT": 17.01,
+        "FILLMORE": 16.76,
+        "LOVEJOY": 15.95,
+        "MASTEN": 17.87,
+        "NIAGARA": 17.19,
+        "NORTH": 18.17,
+        "SOUTH": 17.93,
+        "UNIVERSITY": 17.78
+      },
+      "gapByYear": {
+        "2020": 5.03,
+        "2021": 6.15,
+        "2022": 3.87,
+        "2023": 2.03,
+        "2024": 2.7,
+        "2025": 4.7,
+        "2026": 5.72
+      },
+      "dept": "National Grid",
+      "recentRows": 9293,
+      "slowReliable": true
+    },
+    "Tree Maintenance": {
+      "label": "Trees",
+      "median": 2.31,
+      "pastMedians": {
+        "DELAWARE": 1.88,
+        "ELLICOTT": 2.38,
+        "FILLMORE": 2.54,
+        "LOVEJOY": 2.48,
+        "MASTEN": 2.42,
+        "NIAGARA": 1.56,
+        "NORTH": 2.35,
+        "SOUTH": 2.39,
+        "UNIVERSITY": 2.16
+      },
+      "gapByYear": {
+        "2020": 1.06,
+        "2021": 2.08,
+        "2022": 0.94,
+        "2023": 0.85,
+        "2024": 1.86,
+        "2025": 2.15,
+        "2026": 2.88
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 8821,
+      "slowReliable": true
+    },
+    "Animal & Wildlife Control": {
+      "label": "Animals, pests & wildlife",
+      "median": 3.43,
+      "pastMedians": {
+        "DELAWARE": 2.89,
+        "ELLICOTT": 3.92,
+        "FILLMORE": 2.94,
+        "LOVEJOY": 3.2,
+        "MASTEN": 4.29,
+        "NIAGARA": 3.02,
+        "NORTH": 3.07,
+        "SOUTH": 3.04,
+        "UNIVERSITY": 3.06
+      },
+      "gapByYear": {
+        "2020": 2.04,
+        "2021": 4.0,
+        "2022": 1.77,
+        "2023": 3.04,
+        "2024": 2.39,
+        "2025": 0.81,
+        "2026": 1.26
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 5715,
+      "slowReliable": true
+    },
+    "Fire Safety & Police": {
+      "label": "Police & fire issues",
+      "median": 1.31,
+      "pastMedians": {
+        "DELAWARE": 1.74,
+        "ELLICOTT": 1.4,
+        "FILLMORE": 1.02,
+        "LOVEJOY": 1.19,
+        "MASTEN": 1.04,
+        "NIAGARA": 1.37,
+        "NORTH": 1.56,
+        "SOUTH": 1.55,
+        "UNIVERSITY": 1.05
+      },
+      "gapByYear": {
+        "2020": 0.17,
+        "2021": 0.83,
+        "2022": 0.17,
+        "2023": 0.94,
+        "2024": 6.9,
+        "2025": 76.62,
+        "2026": 10.79
+      },
+      "dept": "Buffalo Police Department",
+      "recentRows": 2067,
+      "slowReliable": true
+    },
+    "Illegal Dumping & Debris": {
+      "label": "Illegal dumping",
+      "median": 0.97,
+      "pastMedians": {
+        "DELAWARE": 2.98,
+        "ELLICOTT": 1.01,
+        "FILLMORE": 0.89,
+        "LOVEJOY": 0.91,
+        "MASTEN": 0.9,
+        "NIAGARA": 0.97,
+        "NORTH": 0.95,
+        "SOUTH": 0.91,
+        "UNIVERSITY": 1.25
+      },
+      "gapByYear": {
+        "2020": 0.77,
+        "2021": 0.62,
+        "2022": 1.05,
+        "2023": 0.67,
+        "2024": 2.11,
+        "2025": 1.33,
+        "2026": 16.04
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 4754,
+      "slowReliable": true
+    },
+    "Vacant & Abandoned Properties": {
+      "label": "Vacant lots & empty houses",
+      "median": 0.83,
+      "pastMedians": {
+        "DELAWARE": 3.8,
+        "ELLICOTT": 0.33,
+        "FILLMORE": 0.83,
+        "LOVEJOY": 0.93,
+        "MASTEN": 0.65,
+        "NIAGARA": 1.19,
+        "NORTH": 1.87,
+        "SOUTH": 1.34,
+        "UNIVERSITY": 1.02
+      },
+      "gapByYear": {
+        "2020": 0.79,
+        "2021": 2.59,
+        "2022": 5.45,
+        "2023": 2.07,
+        "2024": 12.95,
+        "2026": 6.53
+      },
+      "dept": "Permit & Inspection Services",
+      "recentRows": 3238,
+      "slowReliable": true
+    },
+    "Nuisance & Quality of Life": {
+      "label": "Noise & nuisances",
+      "median": 2.36,
+      "pastMedians": {
+        "DELAWARE": 2.08,
+        "ELLICOTT": 3.66,
+        "FILLMORE": 2.91,
+        "LOVEJOY": 1.58,
+        "MASTEN": 1.7,
+        "NIAGARA": 3.81,
+        "NORTH": 3.26,
+        "SOUTH": 1.86,
+        "UNIVERSITY": 1.95
+      },
+      "gapByYear": {
+        "2020": 0.67,
+        "2021": 0.42,
+        "2022": 0.56,
+        "2023": 0.85,
+        "2024": 43.91,
+        "2025": 74.99,
+        "2026": 9.91
+      },
+      "dept": "Buffalo Police Department",
+      "recentRows": 3921,
+      "slowReliable": true
+    },
+    "Obstruction & Hazards": {
+      "label": "Signs, wires & road hazards",
+      "median": 37.01,
+      "pastMedians": {
+        "DELAWARE": 39.51,
+        "ELLICOTT": 40.79,
+        "FILLMORE": 40.88,
+        "LOVEJOY": 34.06,
+        "MASTEN": 39.02,
+        "NIAGARA": 35.21,
+        "NORTH": 41.96,
+        "SOUTH": 29.08,
+        "UNIVERSITY": 36.11
+      },
+      "gapByYear": {
+        "2020": 214.6,
+        "2021": 66.53,
+        "2022": 196.25,
+        "2023": 12.91,
+        "2024": 17.08,
+        "2025": 23.75,
+        "2026": 10.48
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 3726,
+      "slowReliable": true
+    },
+    "Drainage & Sewers": {
+      "label": "Sewers & flooding",
+      "median": 5.28,
+      "pastMedians": {
+        "DELAWARE": 5.08,
+        "ELLICOTT": 5.02,
+        "FILLMORE": 5.25,
+        "LOVEJOY": 5.01,
+        "MASTEN": 5.0,
+        "NIAGARA": 5.09,
+        "NORTH": 5.9,
+        "SOUTH": 6.88,
+        "UNIVERSITY": 5.79
+      },
+      "gapByYear": {
+        "2020": 4.27,
+        "2021": 4.03,
+        "2022": 1.76,
+        "2023": 3.07,
+        "2024": 2.92,
+        "2025": 5.13,
+        "2026": 12.47
+      },
+      "dept": "Buffalo Sewer Authority",
+      "recentRows": 4239,
+      "slowReliable": true
+    },
+    "Sidewalks & Curbs": {
+      "label": "Sidewalks & curbs",
+      "median": 19.96,
+      "pastMedians": {
+        "DELAWARE": 20.07,
+        "ELLICOTT": 19.83,
+        "FILLMORE": 21.17,
+        "LOVEJOY": 18.87,
+        "MASTEN": 20.91,
+        "NIAGARA": 22.97,
+        "NORTH": 22.01,
+        "SOUTH": 17.09,
+        "UNIVERSITY": 19.22
+      },
+      "gapByYear": {
+        "2020": 5.81,
+        "2021": 11.98,
+        "2022": 12.6,
+        "2023": 5.65,
+        "2024": 6.79,
+        "2025": 4.98,
+        "2026": 7.21
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 3166,
+      "slowReliable": true
+    },
+    "Internal & Operations": {
+      "label": "Housing authority & schools",
+      "median": 8.12,
+      "pastMedians": {
+        "DELAWARE": 9.78,
+        "ELLICOTT": 8.94,
+        "FILLMORE": 7.09,
+        "LOVEJOY": 8.12,
+        "MASTEN": 8.03,
+        "NIAGARA": 8.0,
+        "NORTH": 8.78,
+        "SOUTH": 7.99,
+        "UNIVERSITY": 8.8
+      },
+      "gapByYear": {
+        "2020": 4.29,
+        "2021": 2.84,
+        "2022": 3.03,
+        "2023": 1.96,
+        "2024": 4.84,
+        "2025": 3.91,
+        "2026": 11.09
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 2377,
+      "slowReliable": true
+    },
+    "Other": {
+      "label": "Something else",
+      "median": 12.86,
+      "pastMedians": {
+        "DELAWARE": 11.13,
+        "ELLICOTT": 13.99,
+        "FILLMORE": 13.68,
+        "LOVEJOY": 12.09,
+        "MASTEN": 12.21,
+        "NIAGARA": 13.55,
+        "NORTH": 11.95,
+        "SOUTH": 11.17,
+        "UNIVERSITY": 11.96
+      },
+      "gapByYear": {
+        "2020": 4.71,
+        "2021": 4.3,
+        "2022": 7.05,
+        "2023": 4.92,
+        "2024": 6.86,
+        "2025": 5.24,
+        "2026": 6.91
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 2334,
+      "slowReliable": true
+    },
+    "Traffic & Lines": {
+      "label": "Lane lines & street sweeping",
+      "median": 1.04,
+      "pastMedians": {
+        "DELAWARE": 6.11,
+        "ELLICOTT": 0.74,
+        "FILLMORE": 0.31,
+        "LOVEJOY": 1.06,
+        "MASTEN": 0.91,
+        "NIAGARA": 1.57,
+        "NORTH": 3.0,
+        "SOUTH": 1.13,
+        "UNIVERSITY": 1.99
+      },
+      "gapByYear": {
+        "2020": 16.68,
+        "2021": 11.89,
+        "2022": 12.42,
+        "2023": 9.19,
+        "2024": 6.31,
+        "2025": 4.87,
+        "2026": 2.59
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 2627,
+      "slowReliable": true
+    },
+    "Water Services": {
+      "label": "Water service & billing",
+      "median": 8.96,
+      "pastMedians": {
+        "DELAWARE": 12.56,
+        "ELLICOTT": 8.84,
+        "FILLMORE": 7.0,
+        "LOVEJOY": 7.25,
+        "MASTEN": 10.02,
+        "NIAGARA": 9.67,
+        "NORTH": 7.22,
+        "SOUTH": 10.09,
+        "UNIVERSITY": 10.08
+      },
+      "gapByYear": {
+        "2020": 3.47,
+        "2021": 2.86,
+        "2022": 2.08,
+        "2023": 6.19,
+        "2024": 22.97,
+        "2025": 2.49,
+        "2026": 3.0
+      },
+      "dept": "Buffalo Water",
+      "recentRows": 3668,
+      "slowReliable": true
+    },
+    "Abandoned Vehicles": {
+      "label": "Abandoned cars",
+      "median": 1.08,
+      "pastMedians": {
+        "DELAWARE": 0.86,
+        "ELLICOTT": 0.98,
+        "FILLMORE": 1.04,
+        "LOVEJOY": 2.03,
+        "MASTEN": 1.11,
+        "NIAGARA": 0.9,
+        "NORTH": 1.0,
+        "SOUTH": 1.83,
+        "UNIVERSITY": 1.01
+      },
+      "gapByYear": {
+        "2020": 0.72,
+        "2021": 0.19,
+        "2022": 1.11,
+        "2023": 0.98,
+        "2024": 3.66,
+        "2025": 3.57,
+        "2026": 3.18
+      },
+      "dept": "Parking Department",
+      "recentRows": 1559,
+      "slowReliable": true
+    },
+    "Parks & Recreation": {
+      "label": "Parks & rec centers",
+      "median": 3.08,
+      "pastMedians": {
+        "DELAWARE": 4.84,
+        "ELLICOTT": 4.81,
+        "FILLMORE": 3.86,
+        "LOVEJOY": 3.14,
+        "MASTEN": 3.93,
+        "NIAGARA": 1.81,
+        "NORTH": 3.36,
+        "SOUTH": 3.69,
+        "UNIVERSITY": 2.94
+      },
+      "gapByYear": {
+        "2020": 5.5,
+        "2021": 17.04,
+        "2022": 3.5,
+        "2023": 2.18,
+        "2024": 1.01,
+        "2025": 2.0,
+        "2026": 12.02
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 1957,
+      "slowReliable": true
+    },
+    "Meters & Apps": {
+      "label": "Parking meters & pay apps",
+      "median": 2.97,
+      "pastMedians": {
+        "DELAWARE": 6.13,
+        "ELLICOTT": 3.08,
+        "FILLMORE": 3.69,
+        "LOVEJOY": 0.93,
+        "MASTEN": 6.0,
+        "NIAGARA": 7.06,
+        "NORTH": 5.97,
+        "SOUTH": 7.05,
+        "UNIVERSITY": 6.0
+      },
+      "gapByYear": {
+        "2020": 4.9,
+        "2021": 4.13,
+        "2022": 10.73,
+        "2023": 17.34,
+        "2024": 5.61,
+        "2025": 11.84
+      },
+      "dept": "Public Works, Parks, & Streets Department",
+      "recentRows": 421,
+      "slowReliable": true
+    },
+    "Administrative & Records": {
+      "label": "City records & taxes",
+      "median": 5.72,
+      "pastMedians": {
+        "DELAWARE": 4.0,
+        "ELLICOTT": 9.52,
+        "FILLMORE": 2.94,
+        "LOVEJOY": 4.94,
+        "MASTEN": 5.2,
+        "NIAGARA": 5.57,
+        "NORTH": 3.09,
+        "SOUTH": 5.93,
+        "UNIVERSITY": 3.81
+      },
+      "gapByYear": {
+        "2020": 4.94,
+        "2021": 25.6
+      },
+      "dept": "City Clerk",
+      "recentRows": 10,
+      "slowReliable": false
+    },
+    "Graffiti & Obscenity": {
+      "label": "Graffiti",
+      "median": 7.96,
+      "pastMedians": {
+        "DELAWARE": 11.25,
+        "ELLICOTT": 14.92,
+        "FILLMORE": 6.81,
+        "LOVEJOY": 11.72,
+        "MASTEN": 10.26,
+        "NIAGARA": 5.91,
+        "NORTH": 24.85,
+        "SOUTH": 3.75,
+        "UNIVERSITY": 5.58
+      },
+      "gapByYear": {},
+      "dept": "Permit & Inspection Services",
+      "recentRows": 298,
+      "slowReliable": true
+    }
+  },
+  "allRequestsGap": {
+    "2020": 0.95,
+    "2021": 1.34,
+    "2022": 1.15,
+    "2023": 1.21,
+    "2024": 1.94,
+    "2025": 1.87,
+    "2026": 1.64
+  },
+  "closedRows": 510223
+}

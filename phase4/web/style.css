@@ -1,0 +1,680 @@
+/* fonts r saved in assets/fonts so the page works w no internet.
+   NOT ours: Inter (by Rasmus Andersson) and Source Serif 4 (by Adobe), both free under the SIL Open Font License.
+   same latin woff2 files google fonts gives u. inter is one file that has every weight in it */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(assets/fonts/inter-latin.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(assets/fonts/source-serif-4-latin.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(assets/fonts/source-serif-4-italic-latin.woff2) format("woff2");
+}
+
+/* colors + fonts in one place so i only change them once */
+:root {
+  --base: #f5f9f4;
+  --panel: #fff;
+  --ink: #37352f;
+  --ink2: #504e49;
+  --muted: #62615c;
+  --ac: 46, 125, 91;
+  --route: rgb(46, 125, 91);
+  --route2: #256b4c;
+  --tint: #e6f1eb;
+  --rline: #cfe4d8;
+  --hair: rgba(55, 53, 47, .12);
+  --serif: "Source Serif 4", ui-serif, Georgia, serif;
+  --sans: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--base);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+::selection {
+  background: var(--rline);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--route);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+a {
+  color: var(--route2);
+  text-underline-offset: 3px;
+}
+
+/* numbers all the same width so they dont jump around when they change */
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+
+/* ---------- hero (top of the page) ---------- */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 560px;
+  max-height: 900px;
+  overflow: hidden;
+}
+
+/* blurry colored blobs + a big white half circle behind the title */
+.bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.bg i {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: .18;
+}
+.b1 {
+  left: -14%;
+  top: 48%;
+  width: 58%;
+  height: 84%;
+  background: #b5d98c;
+}
+.b2 {
+  left: 24%;
+  top: 58%;
+  width: 54%;
+  height: 76%;
+  background: #8cc5a6;
+}
+.b3 {
+  right: -16%;
+  top: 42%;
+  width: 56%;
+  height: 88%;
+  background: #c6e4f1;
+}
+.dome {
+  position: absolute;
+  left: -28%;
+  right: -28%;
+  top: -52%;
+  height: 112%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, #fff 64%, rgba(255, 255, 255, .86) 78%, rgba(255, 255, 255, 0) 100%);
+}
+
+.copy {
+  position: absolute;
+  z-index: 6;
+  left: 0;
+  right: 0;
+  top: clamp(36px, 8vh, 80px);
+  text-align: center;
+  padding: 0 24px;
+}
+
+h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(44px, 6.2vw, 80px);
+  line-height: 1.04;
+  letter-spacing: -.03em;
+  text-wrap: balance;
+}
+/* green italic part w a highlighter line behind it */
+h1 em {
+  font-style: italic;
+  color: var(--route);
+  background: linear-gradient(var(--rline), var(--rline)) 0 86% / 100% .28em no-repeat;
+}
+
+.lead {
+  max-width: 62ch;
+  margin: 18px auto 0;
+  font-size: 17px;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+/* the form: 3 dropdowns + the button in one white pill */
+.ticket {
+  display: inline-grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 8px;
+  margin-top: 22px;
+  padding: 8px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .86);
+  border: 1px solid var(--hair);
+  box-shadow: 0 18px 40px -22px rgba(30, 40, 35, .45), 0 2px 6px -2px rgba(30, 40, 35, .1);
+  text-align: left;
+}
+.field {
+  display: grid;
+  gap: 1px;
+  padding: 6px 10px 6px 12px;
+  border-radius: 10px;
+  min-width: 150px;
+}
+.field:focus-within {
+  background: var(--tint);
+}
+.field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+/* plain select w the default arrow hidden and our own little arrow drawn as a background image */
+.field select {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  font: 500 15.5px var(--sans);
+  color: var(--ink);
+  padding: 1px 18px 1px 0;
+  cursor: pointer;
+  max-width: 250px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2337352f' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right center;
+}
+.field select:focus {
+  outline: 0;
+}
+
+/* the green "Predict my wait" button, js a normal <button> */
+.go {
+  border: 0;
+  border-radius: 11px;
+  padding: 0 22px;
+  font: 600 15.5px var(--sans);
+  color: #fff;
+  background: var(--route);
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 10px 24px -10px rgba(var(--ac), .75);
+  transition: background .2s, transform .3s cubic-bezier(.16, 1, .3, 1);
+}
+.go:hover {
+  background: var(--route2);
+  transform: translateY(-1px);
+}
+
+
+/* ---------- walking crowd + speech bubbles ---------- */
+/* NOT ours: styling adapted from the 21st.dev "Cold Email Crowd Hero" component (see app.js startCrowd) */
+.crowd {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: -70px;
+  height: min(50vh, 420px);
+  pointer-events: none;
+}
+.peep {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  will-change: transform;
+}
+.peep img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: filter .4s;
+}
+.tip {
+  position: absolute;
+  z-index: 4;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  will-change: transform;
+}
+/* bubble starts shrunk to 0 and pops in when it gets .on */
+.tbox {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transform: translateX(-50%) scale(0);
+  transform-origin: 50% 100%;
+  opacity: 0;
+  transition: transform .45s cubic-bezier(.16, 1, .3, 1), opacity .25s;
+  width: max-content;
+  max-width: 300px;
+  padding: 9px 13px 10px;
+  border-radius: 13px;
+  background: var(--panel);
+  border: 1px solid var(--hair);
+  box-shadow: 0 18px 40px -16px rgba(30, 40, 35, .42), 0 2px 6px -2px rgba(30, 40, 35, .12);
+  font-size: 13.5px;
+  line-height: 1.35;
+  font-weight: 500;
+}
+.tbox.on {
+  transform: translateX(-50%) scale(1);
+  opacity: 1;
+}
+/* little arrow under the bubble. --ax gets set from js so it points at the person */
+.tbox::after {
+  content: "";
+  position: absolute;
+  left: calc(50% + var(--ax, 0px));
+  bottom: -5px;
+  width: 9px;
+  height: 9px;
+  margin-left: -5px;
+  background: var(--panel);
+  border-right: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  transform: rotate(45deg);
+}
+.tbox b {
+  display: block;
+  margin-top: 3px;
+  color: var(--route2);
+  font-weight: 600;
+}
+
+
+/* ---------- results ---------- */
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px 120px;
+}
+
+h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(36px, 4.2vw, 54px);
+  line-height: 1.06;
+  letter-spacing: -.025em;
+  margin: 128px 0 14px;
+  text-wrap: balance;
+}
+h2 em {
+  font-style: italic;
+  color: var(--route);
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 17.5px;
+  max-width: 62ch;
+  margin: 0 0 32px;
+  text-wrap: pretty;
+}
+
+/* big number on the left, the 3 facts on the right */
+.answer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 64px;
+  align-items: end;
+  padding-top: 96px;
+}
+.big {
+  position: relative;
+  display: inline-block;
+  font-family: var(--serif);
+  font-size: 96px;
+  line-height: .95;
+  letter-spacing: -.035em;
+  margin-left: 24px;
+}
+.big small {
+  font-size: .3em;
+  letter-spacing: -.01em;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-weight: 500;
+  margin-left: .45em;
+}
+/* the green pen circle sits on top of the number */
+.loop {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+.say {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 40px 0 0;
+  max-width: 42ch;
+  text-wrap: pretty;
+}
+.say strong {
+  color: var(--route2);
+  font-weight: 600;
+}
+
+.facts {
+  display: grid;
+  margin: 0;
+}
+.facts div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 24px;
+  padding: 16px 0 15px;
+  border-bottom: 1px solid rgba(55, 53, 47, .18);
+}
+.facts div:first-child {
+  border-top: 1px solid rgba(55, 53, 47, .18);
+}
+.facts dt {
+  color: var(--muted);
+  font-size: 15.5px;
+  line-height: 1.4;
+}
+.facts dd {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 25px;
+  line-height: 1;
+  letter-spacing: -.015em;
+  color: var(--ink);
+  text-align: right;
+}
+/* for text answers like "not enough recent data" so they dont look like a big number */
+.facts dd.thin {
+  font: 500 15.5px var(--sans);
+  color: var(--muted);
+  letter-spacing: 0;
+}
+
+/* map on the left, bars on the right */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+}
+/* says out loud that the map + bars are past tickets, not the model */
+.was {
+  font: italic 500 19px var(--serif);
+  color: var(--route2);
+  margin: 0 0 22px;
+}
+.was span {
+  font: 400 15.5px var(--sans);
+  font-style: normal;
+  color: var(--muted);
+}
+
+#map {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  overflow: visible;
+}
+/* only the invisible .hit paths should catch clicks */
+#map .ink,
+#map text {
+  pointer-events: none;
+}
+#map .hit {
+  fill: transparent;
+  cursor: pointer;
+}
+#map .hit:focus-visible {
+  outline: none;
+  stroke: var(--route);
+  stroke-width: 3;
+}
+/* white outline around the names so they r readable on top of the hatching */
+#map text {
+  font: 600 14px var(--sans);
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: rgba(245, 249, 244, .92);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+#map text.sel {
+  font-weight: 700;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 14px;
+}
+.legend svg {
+  flex: 0 0 auto;
+  overflow: visible;
+}
+
+/* each district row is a <button>: name | bar | days */
+.bars {
+  display: grid;
+  gap: 4px;
+}
+.bar {
+  display: grid;
+  grid-template-columns: 96px 1fr 76px;
+  gap: 14px;
+  align-items: center;
+  font-size: 15.5px;
+  background: transparent;
+  border: 0;
+  padding: 3px 0;
+  text-align: left;
+  color: var(--ink2);
+  font-family: inherit;
+  cursor: pointer;
+}
+.bar .t {
+  display: block;
+  height: 26px;
+}
+.bar .t svg {
+  display: block;
+  overflow: visible;
+}
+.bar .v {
+  text-align: right;
+  color: var(--muted);
+  line-height: 1.2;
+}
+.bar .v small {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 400;
+  color: var(--muted);
+  opacity: .85;
+}
+.bar:hover {
+  color: var(--ink);
+}
+.bar.sel {
+  font-weight: 600;
+  color: var(--ink);
+}
+.bar.sel .v {
+  color: var(--ink);
+}
+.barkey {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  font-size: 13.5px;
+  color: var(--muted);
+  margin: 0 0 8px 110px;
+}
+.barkey span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.barkey svg {
+  overflow: visible;
+}
+
+/* year chart filter buttons, also js plain <button>s */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 26px;
+  margin: 0 0 28px;
+}
+.chip {
+  font: 500 16px var(--sans);
+  color: var(--muted);
+  background: none;
+  border: 0;
+  padding: 4px 0 9px;
+  cursor: pointer;
+  transition: color .2s;
+}
+.chip:hover {
+  color: var(--ink);
+}
+/* hand drawn squiggle under the picked one (a little svg drawn as the background) */
+.chip[aria-pressed=true] {
+  color: var(--route2);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='8' viewBox='0 0 120 8' preserveAspectRatio='none'%3E%3Cpath d='M2 5.2C22 2.6 41 6.4 61 3.9S99 2.8 118 4.6' fill='none' stroke='%23256b4c' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") 0 100% / 100% 8px no-repeat;
+}
+
+#years {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+#years text {
+  font: 500 15px var(--sans);
+  fill: var(--muted);
+}
+#years .val {
+  font: 500 22px var(--serif);
+  fill: var(--ink);
+  letter-spacing: -.01em;
+}
+#years .mark {
+  font: italic 500 16px var(--serif);
+  fill: var(--route2);
+}
+
+/* "how much to trust this" w the shrug guy on the right */
+.trust {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 48px;
+  align-items: end;
+  max-width: 980px;
+  margin-top: 112px;
+}
+.trust p {
+  font-size: 19px;
+  line-height: 1.6;
+  color: var(--ink2);
+  max-width: 60ch;
+  margin: 0;
+}
+.trust p + p {
+  margin-top: 16px;
+}
+.trust h2 {
+  margin-top: 0;
+}
+.trust figure {
+  position: relative;
+  margin: 0;
+  height: 292px;
+}
+/* cut off his legs so he looks like hes standing behind the ground line */
+.trust figure img {
+  position: absolute;
+  right: 5px;
+  bottom: -26px;
+  width: 210px;
+  height: auto;
+  clip-path: inset(0 0 26px 0);
+}
+.trust figure svg {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  overflow: visible;
+}
+/* this bubble is always open, no pop in */
+.trust .tbox {
+  transform: translateX(-50%) scale(1);
+  opacity: 1;
+  left: 50%;
+  bottom: auto;
+  top: 2px;
+  box-shadow: 0 10px 24px -14px rgba(30, 40, 35, .4);
+}
+
+
+/* ---------- phones / small screens: stack everything ---------- */
+@media (max-width: 860px) {
+  .ticket {
+    grid-template-columns: 1fr 1fr;
+  }
+  .go {
+    grid-column: 1 / -1;
+    height: 46px;
+  }
+  .answer,
+  .split,
+  .trust {
+    grid-template-columns: 1fr;
+  }
+  .lead {
+    font-size: 16px;
+  }
+  .trust figure {
+    display: none;
+  }
+}
+
+/* ppl who turn off animations in their settings get no transitions */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
